@@ -1,0 +1,3 @@
+cond,accuracy_mean,accuracy_std,precision_macro_mean,precision_macro_std,recall_macro_mean,recall_macro_std,f1_macro_mean,f1_macro_std,std_antar_fold
+B_raw,0.739,0.02,0.753,0.033,0.699,0.013,0.693,0.016,0.231
+C_pcd_dl,0.762,0.027,0.732,0.043,0.73,0.038,0.718,0.043,0.219

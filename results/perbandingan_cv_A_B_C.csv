@@ -1,0 +1,7 @@
+eksperimen,model,f1_macro_cv
+A_pcd_ml,KNN,0.409 ± 0.170
+A_pcd_ml,SVM,0.444 ± 0.179
+A_raw,KNN,0.424 ± 0.169
+A_raw,SVM,0.398 ± 0.167
+B_raw,MobileNetV2,0.612 ± 0.174
+C_pcd_dl,MobileNetV2,0.623 ± 0.183

@@ -1,0 +1,5 @@
+cond,model,accuracy_mean,accuracy_std,precision_macro_mean,precision_macro_std,recall_macro_mean,recall_macro_std,f1_macro_mean,f1_macro_std
+A_pcd_ml,KNN,0.476,0.131,0.443,0.211,0.489,0.092,0.425,0.139
+A_pcd_ml,SVM,0.395,0.136,0.454,0.182,0.441,0.119,0.387,0.14
+A_raw,KNN,0.425,0.097,0.383,0.152,0.443,0.05,0.382,0.109
+A_raw,SVM,0.451,0.09,0.427,0.124,0.472,0.019,0.403,0.066

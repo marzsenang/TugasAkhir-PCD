@@ -1,0 +1,1 @@
+numpy, pandas, opencv-python, scikit-image, scikit-learn, scipy, matplotlib, pillow, imagehash, torch, torchvision, gradio.
